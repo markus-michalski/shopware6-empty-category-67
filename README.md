@@ -103,4 +103,4 @@ GPL-3.0-or-later - see [LICENSE](LICENSE) file for details.
 
 Markus Michalski - [support@markus-michalski.net](mailto:support@markus-michalski.net)
 
-Website: [https://markus-michalski.de](https://markus-michalski.de)
+Website: [https://markus-michalski.net](https://markus-michalski.net)
